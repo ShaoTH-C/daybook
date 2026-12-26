@@ -1,0 +1,14 @@
+node_modules
+dist
+*.tsbuildinfo
+.vite
+.cache
+coverage
+.DS_Store
+Thumbs.db
+.idea
+*.swp
+*.local
+.env*.local
+*.log
+_scratch/
